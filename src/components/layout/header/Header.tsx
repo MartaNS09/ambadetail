@@ -25,7 +25,7 @@ export default function Header() {
       href: "/uslugi/okleyka-auto-plenkoy",
     },
     {
-      name: "Восстановление ЛКП по технологии Refiller F5",
+      name: "Восстановление ЛКП",
       href: "/uslugi/vosstanovlenie-lkp",
     },
     { name: "Химчистка салона", href: "/uslugi/khimchistka-salona" },

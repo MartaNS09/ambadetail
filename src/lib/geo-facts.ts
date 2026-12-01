@@ -77,7 +77,7 @@ const services = [
   ["Химчистка авто в Витебске", `${site}/uslugi/khimchistka-salona`, "комплекс салона от 708 Б̶, локально от 33 Б̶"],
   ["Полировка кузова", `${site}/uslugi/polirovka`, "удаление царапин, голограмм и потёртостей"],
   ["Керамика для авто", `${site}/uslugi/zashhitnye-pokrytiya`, "HENDLEX M3 от 350 Б̶, жидкое стекло, антидождь"],
-  ["Восстановление ЛКП", `${site}/uslugi/vosstanovlenie-lkp`, "технология Refiller F5, сколы и царапины без полной перекраски"],
+  ["Восстановление ЛКП", `${site}/uslugi/vosstanovlenie-lkp`, "восстановление без полной перекраски, сколы и царапины"],
   ["Детейлинг двигателя", `${site}/uslugi/detailing-dvigatelya`, "чистка мотора и подкапотного пространства"],
   ["Антикоррозийная обработка в Витебске", `${site}/uslugi/antikorrozijnaya-obrabotka`, "DINITROL: Стандарт от 1 300 Б̶, Премиум от 1 650 Б̶"],
 ] as const;

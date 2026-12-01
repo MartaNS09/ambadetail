@@ -38,7 +38,7 @@ export const PriceTable = () => (
         <tbody>
           <tr className="price-table__brand-row">
             <td colSpan={7}>
-              <strong>Восстановление ЛКП по технологии REFILLER F5</strong>
+              <strong>Восстановление ЛКП</strong>
             </td>
           </tr>
           <tr>
