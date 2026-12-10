@@ -16,7 +16,7 @@ export default function ZashchitaClient() {
   }, []);
 
   // 🔥 ИЗМЕНЁННЫЙ ЗАГОЛОВОК — С "В ВИТЕБСКЕ"
-  const titleParts = ["Керамика", "для", "авто", "в", "Витебске"];
+  const titleParts = ["Керамика", "на", "авто", "в", "Витебске"];
 
   return (
     <>
@@ -32,7 +32,7 @@ export default function ZashchitaClient() {
             Услуги
           </Link>
           <span className="breadcrumbs__separator">/</span>
-          <span className="breadcrumbs__current">Керамика для авто</span>
+          <span className="breadcrumbs__current">Керамика на авто</span>
         </div>
       </div>
 

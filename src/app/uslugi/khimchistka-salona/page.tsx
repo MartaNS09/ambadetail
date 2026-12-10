@@ -9,9 +9,9 @@ import {
 const pageUrl = "https://ambadetail.by/uslugi/khimchistka-salona";
 const pageImage = "https://ambadetail.by/images/services/salon.webp";
 
-const title = "Химчистка авто в Витебске | салон от 708 Б̶";
+const title = "Химчистка авто в Витебске от 708 Б̶ | салон и запахи";
 const description =
-  "Химчистка авто в Витебске: комплекс салона от 708 Б̶, локально от 33 Б̶. Кожа, ткань, алькантара, Koch и LeTech, удаление запахов. ул. Академика Павлова, 44А. +375 29 223 03 22";
+  "Химчистка авто в Витебске от 708 Б̶: комплекс салона, локально от 33 Б̶, кожа/ткань/алькантара, удаление запахов. Ambadetail. +375 29 223 03 22";
 
 export const metadata: Metadata = {
   title: {
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   openGraph: {
     title,
     description:
-      "Химчистка салона в Витебске: комплекс от 708 Б̶, локально от 33 Б̶. Koch и LeTech, удаление пятен и запахов. Гарантия до 6 месяцев.",
+      "Химчистка авто в Витебске от 708 Б̶: комплекс салона, локально от 33 Б̶, удаление пятен и запахов. Гарантия до 6 месяцев.",
     url: pageUrl,
     siteName: "Ambadetail",
     images: [
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title,
     description:
-      "Химчистка салона в Витебске: комплекс от 708 Б̶, локально от 33 Б̶, Koch и LeTech.",
+      "Химчистка авто в Витебске от 708 Б̶: комплекс салона, локально от 33 Б̶.",
     images: ["/images/services/salon.webp"],
   },
   alternates: {

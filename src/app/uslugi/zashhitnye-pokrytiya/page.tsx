@@ -9,9 +9,9 @@ import {
 const pageUrl = "https://ambadetail.by/uslugi/zashhitnye-pokrytiya";
 const pageImage = "https://ambadetail.by/images/services/lamba.webp";
 
-const title = "Керамика для авто в Витебске | защитное покрытие кузова";
+const title = "Керамика на авто в Витебске от 350 Б̶ | HENDLEX";
 const description =
-  "Керамика для авто в Витебске: защитное покрытие кузова HENDLEX M3 от 350 Б̶, жидкое стекло, антидождь. Ambadetail, ул. Академика Павлова, 44А. +375 29 223 03 22";
+  "Керамика на авто в Витебске от 350 Б̶: керамическое покрытие кузова HENDLEX M3, жидкое стекло, антидождь. Ambadetail. +375 29 223 03 22";
 
 export const metadata: Metadata = {
   title: {
@@ -50,11 +50,11 @@ export const metadata: Metadata = {
 const breadcrumbs = breadcrumbSchema([
   { name: "Главная", url: "https://ambadetail.by/" },
   { name: "Услуги", url: "https://ambadetail.by/uslugi" },
-  { name: "Керамика для авто", url: pageUrl },
+  { name: "Керамика на авто", url: pageUrl },
 ]);
 
 const service = serviceSchema({
-  name: "Керамика для авто в Витебске",
+  name: "Керамика на авто в Витебске",
   serviceType: "Керамическое защитное покрытие автомобиля",
   description,
   url: pageUrl,
@@ -64,9 +64,14 @@ const service = serviceSchema({
 
 const faq = faqPageSchema([
   {
+    question: "Сколько стоит керамика на авто в Витебске?",
+    answer:
+      "Керамика на авто HENDLEX M3 в 1 слой для 1 класса — 350 Б̶, 2 слоя — 550 Б̶, 3 слоя — 750 Б̶, 4 слоя — 900 Б̶. Керамика на плёнку — от 500 Б̶. Цена зависит от класса авто и числа слоёв.",
+  },
+  {
     question: "Сколько стоит керамика для авто в Витебске?",
     answer:
-      "Керамическое покрытие HENDLEX M3 в 1 слой для автомобиля 1 класса — 350 Б̶, 2 слоя — 550 Б̶, 3 слоя — 750 Б̶, 4 слоя — 900 Б̶. Керамика на плёнку — от 500 Б̶. Цена зависит от класса авто и числа слоёв. Прайс на странице услуги.",
+      "Керамическое покрытие кузова в Ambadetail — от 350 Б̶. Точная сумма зависит от класса автомобиля и количества слоёв HENDLEX M3.",
   },
   {
     question: "Чем керамика отличается от жидкого стекла?",

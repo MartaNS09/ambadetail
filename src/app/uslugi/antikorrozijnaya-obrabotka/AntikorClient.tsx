@@ -22,7 +22,7 @@ export default function AntikorClient() {
     setOpenFaq(openFaq === index ? null : index);
   };
 
-  const titleParts = ["Антикоррозийная", "обработка", "в", "Витебске"];
+  const titleParts = ["Антикор", "авто", "в", "Витебске"];
 
   return (
     <>
@@ -36,13 +36,13 @@ export default function AntikorClient() {
             Услуги
           </Link>
           <span className="breadcrumbs__separator">/</span>
-          <span className="breadcrumbs__current">Антикоррозийная обработка</span>
+          <span className="breadcrumbs__current">Антикор авто</span>
         </div>
       </div>
 
       <section
         className="service-hero"
-        aria-label="Антикоррозийная обработка автомобиля в Витебске"
+        aria-label="Антикор авто в Витебске"
       >
         <div className="service-hero__bg">
           <Image

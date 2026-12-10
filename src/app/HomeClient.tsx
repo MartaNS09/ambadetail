@@ -84,7 +84,7 @@ export default function HomeClient() {
     },
   ];
 
-  const titleBeforeVitebsk = "Детейлинг студия в";
+  const titleBeforeVitebsk = "Оклейка и тонировка авто в";
   const vitebsk = "Витебске";
   const titleLettersBefore = titleBeforeVitebsk.split("");
 
@@ -102,8 +102,7 @@ export default function HomeClient() {
             <h1 className="hero__title">
               {/* Скрытый текст для поисковиков */}
               <span className="sr-only">
-                Детейлинг студия Ambadetail в Витебске — оклейка плёнкой,
-                тонировка стёкол, полировка и химчистка
+                Оклейка, тонировка и химчистка авто в Витебске — Ambadetail
               </span>
 
               {/* Анимированные буквы для пользователей */}

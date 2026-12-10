@@ -5,6 +5,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { Calendar, Clock, Tag, ChevronRight, Search } from "lucide-react";
 import { blogPosts } from "./data/posts";
+import { shouldHideBlogFromListing } from "./index-policy";
 import "./page.scss";
 
 export default function BlogClient() {
@@ -19,13 +20,18 @@ export default function BlogClient() {
     return () => clearTimeout(timer);
   }, []);
 
+  const listedPosts = useMemo(
+    () => blogPosts.filter((post) => !shouldHideBlogFromListing(post.slug)),
+    [],
+  );
+
   const categories = useMemo(() => {
-    const all = ["Все", ...new Set(blogPosts.map((post) => post.category))];
+    const all = ["Все", ...new Set(listedPosts.map((post) => post.category))];
     return all;
-  }, []);
+  }, [listedPosts]);
 
   const filteredPosts = useMemo(() => {
-    return blogPosts.filter((post) => {
+    return listedPosts.filter((post) => {
       const matchesSearch =
         post.title.toLowerCase().includes(searchTerm.toLowerCase()) ||
         post.excerpt.toLowerCase().includes(searchTerm.toLowerCase()) ||
@@ -36,7 +42,7 @@ export default function BlogClient() {
         selectedCategory === "Все" || post.category === selectedCategory;
       return matchesSearch && matchesCategory;
     });
-  }, [searchTerm, selectedCategory]);
+  }, [listedPosts, searchTerm, selectedCategory]);
 
   const titleParts = ["БЛОГ", "AMBADETAIL"];
 

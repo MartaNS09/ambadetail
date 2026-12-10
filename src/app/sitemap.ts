@@ -1,8 +1,6 @@
 import { MetadataRoute } from "next";
 import { blogPosts } from "./blog/data/posts";
-import { GEO_MIRROR_BLOG_SLUGS } from "./blog/geo-mirrors";
-
-const geoMirrorSet = new Set(GEO_MIRROR_BLOG_SLUGS);
+import { shouldExcludeFromSitemap } from "./blog/index-policy";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://ambadetail.by";
@@ -110,16 +108,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: `${baseUrl}/blog`,
       lastModified: currentDate,
       changeFrequency: "weekly" as const,
-      priority: 0.9,
+      priority: 0.5,
     },
-    // Информационные статьи (geo-зеркала услуг исключены — canonical на /uslugi/*)
+    // Geo-зеркала и thin-info (near-zero CTR) исключены — см. blog/index-policy.ts
     ...blogPosts
-      .filter((post) => !geoMirrorSet.has(post.slug))
+      .filter((post) => !shouldExcludeFromSitemap(post.slug))
       .map((post) => ({
         url: `${baseUrl}/blog/${post.slug}`,
         lastModified: new Date(post.date),
         changeFrequency: "monthly" as const,
-        priority: 0.6,
+        priority: 0.5,
       })),
   ];
 
